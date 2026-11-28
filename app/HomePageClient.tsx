@@ -277,7 +277,7 @@ const TESTIMONIAL_CARDS = [
             {
               name: 'Irik · USA',
               src: '/images/testimonial-irik-clawson-sunset.jpg',
-              alt: 'Robert Zaher smiling on horseback beside a river valley',
+              alt: 'Irik, a past guest, smiling on horseback beside a river valley at sunset',
               quote: 'Endless riding from one plain to the next, across the Steppe, by the lakes…. Magical. What more is there in life?',
               objectPosition: '62% center',
             },
@@ -300,7 +300,7 @@ const TESTIMONIAL_CARDS = [
 const GALLERY_IMAGES = [
   { src: '/images/guide.jpg', alt: 'Mongolian horseman in traditional dress' },
   { src: '/images/rob-family.jpg', alt: 'Robert with the host family outside a traditional ger in Mongolia' },
-  { src: '/images/testimonial-irik-clawson-sunset.jpg', alt: 'Robert Zaher smiling on horseback beside a river valley' },
+  { src: '/images/testimonial-irik-clawson-sunset.jpg', alt: 'Irik, a past guest, smiling on horseback beside a river valley at sunset' },
   { src: '/images/testimonial-fin-bennet-host.jpg', alt: 'Fin Bennet and his Mongolian host wearing traditional deels on the open steppe' },
   { src: '/images/testimonial-milou.jpeg', alt: 'Milou travelling by motorbike through the Mongolian steppe' },
   { src: '/images/lake.jpg', alt: 'Sunlit river valley in Mongolia' },

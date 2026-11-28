@@ -292,7 +292,7 @@ const TESTIMONIAL_CARDS = [
               name: 'Fin · UK',
               src: '/images/testimonial-fin-bennet-host.jpg',
               alt: 'Fin Bennet and his Mongolian host wearing traditional deels on the open steppe',
-              quote: 'It couldn’t be further from back home and that makes me so excited.',
+              quote: 'There is something quite surreal about finding yourself herding sheep across the steppe or spending time alone at a campsite surrounded by seemingly endless wilderness.',
               objectPosition: 'center 42%',
             },
           ];
@@ -1286,6 +1286,8 @@ export default function Home({ tourDates, priceHoldActive = false }: { tourDates
         .testimonial-body { padding: 1.6rem; }
         .testimonial-quote { font-family: var(--font-cormorant), 'Cormorant Garamond', serif; font-size: 1.45rem; line-height: 1.45; color: var(--cream); font-style: italic; }
         .testimonial-name { margin-top: 1.2rem; font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); }
+        .google-reviews-link { display: block; width: fit-content; margin: 2.5rem auto 0; font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(201,169,110,0.4); padding-bottom: 0.3rem; }
+        .google-reviews-link:hover { border-bottom-color: var(--gold); }
         .contact-section { background: var(--dark); padding: 5.5rem 6rem; }
         .contact-layout { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3.5rem; align-items: center; }
         .contact-intro .section-body { margin: 1rem 0 1.6rem; }
@@ -2027,6 +2029,7 @@ export default function Home({ tourDates, priceHoldActive = false }: { tourDates
             </article>
           ))}
         </div>
+        <a className="google-reviews-link reveal" href="https://maps.google.com/?cid=8222919180686158972" target="_blank" rel="noopener noreferrer">★ 5.0 on Google · Read the reviews</a>
       </section>
 
       <div className="divider"><div className="divider-line"></div><div className="divider-ornament">✦</div><div className="divider-line"></div></div>

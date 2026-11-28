@@ -1826,8 +1826,8 @@ export default function Home({ tourDates, priceHoldActive = false }: { tourDates
           <div className="intro-points">
             <div><span className="intro-point-value">Beginner</span><p className="intro-point-label">Riders Welcome</p></div>
             <div><span className="intro-point-value">Max 8</span><p className="intro-point-label">Guests Per Departure</p></div>
-            <div><span className="intro-point-value">16+</span><p className="intro-point-label">With a Parent or Guardian</p></div>
-            <div><span className="intro-point-value">Direct</span><p className="intro-point-label">Family Partnership</p></div>
+            <div><span className="intro-point-value">16+</span><p className="intro-point-label">Minimum Age · Under 18 With a Parent</p></div>
+            <div><span className="intro-point-value">Nomadic</span><p className="intro-point-label">Host Family</p></div>
           </div>
         </div>
       </section>

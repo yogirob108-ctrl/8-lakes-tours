@@ -1823,7 +1823,6 @@ export default function Home({ tourDates, priceHoldActive = false }: { tourDates
           <h2 className="section-title">Mongolia<br /><em>Beyond Tourism</em></h2>
           <p className="section-body">This is a chance to step out of everyday life and into the vastness of the steppe. You&apos;ll wake up in a ger, ride open country with local horsemen, and live alongside a family whose way of life has been attuned to this land for generations.</p>
           <p className="section-body" style={{marginTop:'1.2rem'}}>The steppe moves to her own natural rhythms. Ride, eat, rest, laugh, drink tea, look at the sky, and remember what simplicity feels like. For some people that is the whole point.</p>
-          <p className="section-body" style={{marginTop:'1.2rem'}}>Plans can change, so come open and flexible. You may be invited outside your comfort zone, but nothing is ever forced. You can always say no, rest, or spend the day closer to nomadic life, and there is always a gracious and helpful hand on the steppe.</p>
           <div className="intro-points">
             <div><span className="intro-point-value">Beginner</span><p className="intro-point-label">Riders Welcome</p></div>
             <div><span className="intro-point-value">Max 8</span><p className="intro-point-label">Guests Per Departure</p></div>

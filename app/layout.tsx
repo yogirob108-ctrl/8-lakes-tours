@@ -5,6 +5,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import Script from "next/script";
 import "./globals.css";
 import GoogleConsentBanner from "./components/GoogleConsentBanner";
+import ContactClickTracker from "./components/ContactClickTracker";
 import { GOOGLE_CONSENT_DEFAULTS } from "@/lib/google-consent.mjs";
 
 const cormorant = Cormorant_Garamond({
@@ -155,6 +156,7 @@ export default function RootLayout({
         <Analytics />
         <SpeedInsights />
         <GoogleConsentBanner />
+        <ContactClickTracker />
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-E9PW7T08LZ" strategy="lazyOnload" />
         <Script id="google-analytics" strategy="lazyOnload">{`
           gtag('js', new Date());

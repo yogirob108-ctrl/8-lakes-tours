@@ -1,9 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isPriceHoldActive } from '../lib/price-hold.mjs';
+import { isPriceHoldActive, PRICE_HOLD_ENABLED } from '../lib/price-hold.mjs';
 
-test('the price hold runs through 31 December in Hawaii and then ends', () => {
-  assert.equal(isPriceHoldActive(new Date('2026-12-31T23:59:59-10:00')), true);
+test('the price hold is switched off, so no 1 January price rise is announced', () => {
+  assert.equal(PRICE_HOLD_ENABLED, false);
+  assert.equal(isPriceHoldActive(new Date('2026-12-20T12:00:00Z')), false);
   assert.equal(isPriceHoldActive(new Date('2027-01-01T00:00:00-10:00')), false);
 });
 

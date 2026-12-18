@@ -108,6 +108,16 @@ function planningGuides(priceHoldActive: boolean): Guide[] {
       ],
     },
     {
+      id: 'getting-there-and-when-to-book',
+      title: 'How do I get to Mongolia, and when should I book?',
+      paragraphs: [
+        'You fly into Chinggis Khaan International Airport in Ulaanbaatar. There are no direct flights from North America, so most people connect through Seoul, Beijing, Tokyo or Istanbul. From Europe there are also connections through Istanbul and Frankfurt.',
+        'Summer is the busy season for flights into Mongolia, and July around Naadam is the busiest of all. Seats get scarce and fares go up the closer you get, so it pays to book your flights as soon as your trip date is set.',
+        'Plan to land in Ulaanbaatar at least a day before your departure. From there you take the bus out to Bat-Ulzii, where the family picks you up, and there is usually only one bus a day, so a late flight can cost you a day.',
+        'If you are planning a trip for this summer, this is the order I would do it in: pick your date and book your place, since each departure takes at most 8 riders. Then book your flights. Check whether your passport needs a visa. Buy travel insurance that covers horse riding. In the weeks before you come, take a few riding lessons if you can, and use the preparation page to pack.',
+      ],
+    },
+    {
       id: 'orkhon-khovsgol-gobi',
       title: 'Orkhon Valley, Khövsgöl or the Gobi: where should you ride?',
       paragraphs: [

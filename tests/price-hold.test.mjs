@@ -20,3 +20,15 @@ test('the announced price rise does not touch checkout amounts', async () => {
   assert.equal(pricing.BASE_ONLINE_PAYMENT_USD, 999);
   assert.equal(pricing.BASE_LOCAL_FAMILY_PAYMENT_USD, 1000);
 });
+
+// Review guard for the 16 Dec 2026 switch-off (PR #88): turning the dated
+// price-hold copy off must not move what Stripe charges. These are the online
+// deposit amounts per guest for each group tier.
+test('switching the price hold off leaves checkout amounts unchanged', async () => {
+  const { getGroupPricing, BASE_PRICE_USD } = await import('../lib/group-pricing.mjs');
+  assert.equal(BASE_PRICE_USD, 1999);
+  assert.deepEqual(
+    [1, 2, 3, 4, 5, 6, 7, 8].map(n => getGroupPricing(n).onlinePerPersonUsd),
+    [999, 999, 974, 974, 949, 949, 899, 899],
+  );
+});

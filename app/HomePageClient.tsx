@@ -441,7 +441,6 @@ const SEASONS = [
 ] as const;
 
 export default function Home({ tourDates, priceHoldActive = false }: { tourDates: TourDateOption[]; priceHoldActive?: boolean }) {
-  const scheduledDepartures = tourDates.filter(option => option.startDate && !option.requiresConfirmation);
   // Scheduled departures split by season for the two pickers; the request-only
   // option has no startDate and is offered separately beneath them.
   const seasonDepartures = useMemo(() => {
@@ -1228,20 +1227,8 @@ export default function Home({ tourDates, priceHoldActive = false }: { tourDates
         .faq-practical-link a { color: var(--gold); text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.68rem; font-weight: 800; text-decoration: none; }
         .faq-practical-link a:hover { color: var(--cream); }
 
-        .offer-strip { background: var(--ink); border-top: 1px solid rgba(200,169,110,0.22); border-bottom: 1px solid rgba(200,169,110,0.22); padding: 1.3rem 6rem; display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1.5fr) auto; gap: 1.5rem; align-items: center; }
-        .offer-strip-kicker { font-size: 0.6rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.35rem; }
-        .offer-strip-title { font-family: var(--font-cormorant), 'Cormorant Garamond', serif; font-size: 1.65rem; font-weight: 300; color: var(--cream); line-height: 1.12; }
-        .offer-strip-note { margin-top: 0.45rem; max-width: 36rem; color: rgba(212,207,196,0.72); font-size: 0.72rem; line-height: 1.5; }
-        .offer-strip-facts { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 0.6rem; }
-        .offer-fact { border-left: 1px solid rgba(200,169,110,0.28); padding-left: 0.85rem; min-width: 0; }
-        .offer-fact strong { display: block; color: var(--cream); font-size: 0.92rem; line-height: 1.25; overflow-wrap: anywhere; }
-        .offer-fact span { display: block; margin-top: 0.2rem; color: rgba(212,207,196,0.68); font-size: 0.58rem; line-height: 1.45; letter-spacing: 0.16em; text-transform: uppercase; }
-        .offer-fact-note { display: block; margin-top: 0.15rem; color: var(--gold); font-size: 0.62rem; font-style: italic; letter-spacing: 0.04em; opacity: 0.85; }
-        .offer-strip-hold { color: var(--gold); font-weight: 400; }
         .pay-bar-founding { margin: 0; color: var(--gold); font-size: 0.78rem; letter-spacing: 0.04em; line-height: 1.5; text-align: center; }
         .price-hold { margin: -0.4rem 0 1.2rem; color: var(--gold); font-size: 0.78rem; letter-spacing: 0.04em; line-height: 1.5; }
-        .offer-strip-cta { display: inline-flex; justify-content: center; align-items: center; white-space: nowrap; background: var(--gold); border: 1px solid var(--gold); border-radius: var(--radius-soft); color: var(--dark); text-decoration: none; font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; padding: 0.9rem 1.2rem; transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s ease; }
-        .offer-strip-cta:hover { background: var(--cream); border-color: var(--cream); transform: translateY(-1px); }
 
         .intro { background: var(--dark); display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
         .intro-img { position: relative; aspect-ratio: 3/4; overflow: hidden; border-radius: var(--radius-photo); }
@@ -1617,11 +1604,6 @@ export default function Home({ tourDates, priceHoldActive = false }: { tourDates
         .hero-actions { flex-direction: column; align-items: stretch; gap: 0.8rem; }
           .hero-actions .btn-primary, .hero-actions .btn-ghost { text-align: center; }
           .intro-points { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 0.75rem; margin-top: 2.2rem; align-items: start; }
-          .offer-strip { padding: 1.25rem 1.2rem; grid-template-columns: 1fr; gap: 1rem; }
-          .offer-strip-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-          .offer-fact { padding-left: 0.65rem; }
-          .offer-fact strong { font-size: 0.82rem; }
-          .offer-strip-cta { width: 100%; }
           .intro-point-value { font-size: clamp(1.25rem, 7vw, 1.55rem); }
           .intro-point-label { font-size: 0.48rem; letter-spacing: 0.12em; line-height: 1.55; overflow-wrap: normal; }
           .trust-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.65rem; }
@@ -1790,21 +1772,6 @@ export default function Home({ tourDates, priceHoldActive = false }: { tourDates
           </div>
         </div>
       </div>
-
-      {scheduledDepartures.length > 0 && <section className="offer-strip" aria-label="2027 season availability and price summary">
-        <div>
-          <p className="offer-strip-kicker">Now booking</p>
-          <h2 className="offer-strip-title">The 2027 season, May–September</h2>
-          <p className="offer-strip-note">Fortnightly departures in small groups of up to 8.{priceHoldActive && <> <strong className="offer-strip-hold">{foundingRateLine(BASE_PRICE_USD)}</strong></>}</p>
-        </div>
-        <div className="offer-strip-facts">
-          <div className="offer-fact"><strong>{pricing.tourPrice}</strong><span>Total per person</span><small className="offer-fact-note">Group rates apply</small></div>
-          <div className="offer-fact"><strong>9 days</strong><span>Orkhon & Eight Lakes</span></div>
-          <div className="offer-fact"><strong>Beginner friendly</strong><span>Local horsemen guide</span></div>
-          <div className="offer-fact"><strong>Max 8</strong><span>Guests per departure</span></div>
-        </div>
-        <a className="offer-strip-cta" href="#trip-details" onClick={scrollToTourDates}>See dates &amp; book</a>
-      </section>}
 
 
       {/* INTRO */}

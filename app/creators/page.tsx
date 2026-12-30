@@ -22,7 +22,7 @@ const youGet = [
 
 const weAsk = [
   '3 reels in your own style',
-  "Stories while you're out there, with your link",
+  "Stories while you're out there (Starlink at base camp), with your link",
   '15 or so photos and clips, and the OK to run your posts as ads',
   'Everything up within 6 weeks',
 ];
@@ -49,7 +49,7 @@ export default function CreatorsPage() {
           9 days with Ganbold&apos;s herding family and a 4-day ride to the Eight Lakes. I lived with them for a while
           and we built the trip together. Over half of every booking goes to them, and groups stay at 8 riders.
         </p>
-        <p className="cr-eyebrow">BEGINNERS WELCOME · STARLINK AT BASE CAMP · 5.0 ON GOOGLE AND TRIPADVISOR</p>
+        <p className="cr-eyebrow">BEGINNERS WELCOME · 8 RIDERS MAX</p>
       </section>
 
       <div className="cr-pad cr-pair">
@@ -136,6 +136,7 @@ export default function CreatorsPage() {
             <a href="https://www.instagram.com/8lakestours">@8lakestours</a>
           </span>
         </div>
+        <p className="cr-rating">★ 5.0 on Google and Tripadvisor</p>
         <p className="cr-note">You cover flights to Ulaanbaatar, a visa if needed, and riding insurance.</p>
       </footer>
 
@@ -164,6 +165,7 @@ export default function CreatorsPage() {
         .cr-date-list { font-family: var(--font-cormorant), serif; font-size: 24px; }
         .cr-note { flex-basis: 100%; margin: 0; font-size: 14px; color: #6b5d4c; }
         .cr-end { padding-top: 28px; }
+        .cr-rating { margin: 0 0 6px; font-size: 14px; color: #7d4f1c; }
         .cr-sign { border-top: 1px solid #c9b89c; padding-top: 18px; margin-bottom: 10px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; font-size: 15px; color: #6b5d4c; }
         .cr-sign a { color: #7d4f1c; }
         .cr .cr-reply { font-family: var(--font-cormorant), serif; font-size: 26px; color: #2b2219; text-decoration: none; }
